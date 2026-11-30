@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Callback - Bóng Đá Giải Mã</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6}code,textarea{width:100%;box-sizing:border-box;font-size:15px;padding:10px;border:1px solid #bbb;border-radius:8px}button{padding:10px 18px;font-size:16px;border-radius:8px;border:0;background:#fe2c55;color:#fff;cursor:pointer;margin-top:8px}</style></head><body>
+<h1>Bóng Đá Giải Mã</h1><div id="o"></div>
+<script>
+var q=new URLSearchParams(location.search),o=document.getElementById("o");
+if(q.get("error")){o.innerHTML="<p>Authorization was not completed: "+(q.get("error_description")||q.get("error"))+"</p>"}
+else if(q.get("code")){o.innerHTML='<p>Authorization successful. Copy the code below and paste it into MKT Studio.</p><textarea id="c" rows="3" readonly></textarea><br><button onclick="var c=document.getElementById(\'c\');c.select();document.execCommand(\'copy\');this.textContent=\'Copied\'">Copy code</button>';document.getElementById("c").value=q.get("code")}
+else{o.innerHTML="<p>Football tactics explained with animated diagrams. This page receives the TikTok authorization code for the owner of this tool.</p>"}
+</script></body></html>
